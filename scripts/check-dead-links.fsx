@@ -15,6 +15,7 @@ open Polly.Retry
 let exclusionCodes = Map.ofArray [|
     "https://www.lkokemohr.de/fsharp_godot.html", HttpStatusCode.TooManyRequests // GitHub runner receives this often
     "https://www.reddit.com/r/fsharp/", HttpStatusCode.Forbidden
+    "https://dotnetfiddle.net/", HttpStatusCode.Forbidden
 |]
 
 let ignoredLinks = Set.ofArray [|
