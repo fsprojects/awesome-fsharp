@@ -198,6 +198,7 @@ Looking to have a more enjoyable experience when consuming a popular .NET librar
 - [Elmish.WPF](https://github.com/elmish/Elmish.WPF) - Elmish (or MVU) approach to WPF programming.
 - [Epoxy](https://github.com/kekyo/epoxy) - An independent flexible XAML MVVM library for .NET.
 - [Fabulous](https://github.com/fabulous-dev/Fabulous) - F# functional app development, using declarative dynamic UI.
+- [Goo](https://github.com/obselate/goo) - Declarative GUI framework without XAML for desktop, Android, and web apps.
 <!--lint enable double-link -->
 
 ## HTTP Clients
