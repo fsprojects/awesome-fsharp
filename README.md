@@ -76,6 +76,7 @@ Looking to have a more enjoyable experience when consuming a popular .NET librar
 - [Akkling](https://github.com/Horusiath/Akkling) - F# typed API for Akka.NET.
 - [Orleankka](https://github.com/OrleansContrib/Orleankka) - Functional extension for Microsoft Orleans framework.
 - [Orleans](https://github.com/dotnet/orleans) - Distributed virtual actor model.
+- [Orleans.FSharp](https://github.com/Neftedollar/orleans-fsharp) - F#-first API for Microsoft Orleans with typed grain contracts and explicit state transitions.
 - [Proto.actor](https://github.com/AsynkronIT/protoactor-dotnet) - Cross-platform actor framework for .NET, Go, Java and Kotlin.
 
 ## Build Tools
