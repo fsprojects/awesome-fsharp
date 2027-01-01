@@ -4,6 +4,8 @@ F# is a programming language with focus on immutability, type inference, first-c
 
 This is a curated list of awesome F# frameworks, libraries, software and resources.
 
+You can also [search this list's GitHub repositories](https://browseawesome.com/lists/awesome-fsharp/) and filter them by language or last update.
+
 ## Contents
 - [Main Language-Related Repositories](#main-language-related-repositories)
 - [F# Wrappers for Popular .NET Libraries](#f-wrappers-for-popular-net-libraries)
